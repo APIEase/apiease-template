@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "protocolVersion": "1.0.0",
-  "sourceManifestIdentity": "sha256:fbc864f94e60cd3033589dbb3f0322873b2317c7429b4e08b16d0c36249d3337",
+  "sourceManifestIdentity": "sha256:ff490b4d41c284bc6e9216af0cc41035596de37761133b2f685271c455039120",
   "moduleSetIdentity": "sha256:e0fd258810ccb1df8c9e7c685624b40be7485a2d5ccd32a34775b02b5359caae",
   "readingGuide": [
     {
@@ -81,5 +81,5 @@
     "variable-construction.md",
     "widget-construction.md"
   ],
-  "snapshotIdentity": "sha256:174e2f4d4b7a986fc3965fa295f479dbbcd159cc9f0bbbb0f2d11a59a620c665"
+  "snapshotIdentity": "sha256:22e67751e8ded648358379be8dada1bf45001346f05d330328b0ac943b8e8d49"
 }
